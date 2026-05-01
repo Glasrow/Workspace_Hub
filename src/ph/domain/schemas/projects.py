@@ -1,0 +1,12 @@
+import uuid
+
+from pydantic import BaseModel, Field
+
+
+class ProjectCreateIn(BaseModel):
+    name: str = Field(min_length=1, max_length=120)
+
+
+class ProjectOut(BaseModel):
+    id: uuid.UUID
+    name: str

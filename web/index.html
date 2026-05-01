@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Productivity Hub Demo</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>Productivity Hub Demo</h1>
+      <p class="hint">Minimal Vite + vanilla JS client for backend smoke checks.</p>
+
+      <section>
+        <h2>Register</h2>
+        <form id="register-form">
+          <label>
+            Username
+            <input id="reg-username" name="username" required />
+          </label>
+          <label>
+            Email
+            <input id="reg-email" name="email" type="email" required />
+          </label>
+          <label>
+            Password
+            <input id="reg-password" name="password" type="password" required />
+          </label>
+          <label>
+            Workspace name
+            <input id="reg-workspace" name="workspace_name" required />
+          </label>
+          <button type="submit">Register</button>
+        </form>
+      </section>
+
+      <section>
+        <h2>Login</h2>
+        <form id="login-form">
+          <label>
+            Email
+            <input id="login-email" name="email" type="email" required />
+          </label>
+          <label>
+            Password
+            <input id="login-password" name="password" type="password" required />
+          </label>
+          <button type="submit">Login</button>
+        </form>
+      </section>
+
+      <section>
+        <h2>Session</h2>
+        <p><strong>Token:</strong> <span id="token-state">-</span></p>
+        <p><strong>Workspace:</strong> <span id="workspace-state">-</span></p>
+        <button id="clear-session-btn" type="button">Clear Session</button>
+      </section>
+
+      <section>
+        <h2>Load Tasks</h2>
+        <button id="load-tasks-btn" type="button">Load Tasks</button>
+      </section>
+
+      <section>
+        <h2>Create Task</h2>
+        <form id="create-task-form">
+          <label>
+            Title
+            <input id="task-title" name="title" required />
+          </label>
+          <label>
+            Priority (1-5)
+            <input id="task-priority" name="priority" type="number" min="1" max="5" value="3" required />
+          </label>
+          <button type="submit">Create Task</button>
+        </form>
+      </section>
+
+      <section>
+        <h2>Tasks</h2>
+        <ul id="tasks-list"></ul>
+      </section>
+
+      <p id="status-line" class="status"></p>
+    </main>
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>

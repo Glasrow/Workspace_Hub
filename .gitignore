@@ -1,0 +1,86 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.py,cover
+.python-version
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Tooling caches
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.hypothesis/
+.tox/
+.nox/
+
+# Coverage
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+
+# Logs and runtime files
+*.log
+*.pid
+*.seed
+*.out
+*.err
+tmp/
+storage/
+uploads/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Build artifacts
+build/
+dist/
+site/
+*.egg-info/
+pip-wheel-metadata/
+
+# IDE / editor
+.idea/
+.vscode/
+*.iml
+
+# OS junk
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Environments / secrets
+.env
+.env.*
+!.env.example
+!scripts/.env.example
+
+# SQLite / local DBs
+*.sqlite3
+*.db
+
+# Node (if added later)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Keep migrations tracked; ignore only compiled files
+alembic/**/*.pyc
+
+# Celery beat runtime state
+celerybeat-schedule*
+
+# OS/editor junk
+.DS_Store
+*.swp
+*.swo
+*~
